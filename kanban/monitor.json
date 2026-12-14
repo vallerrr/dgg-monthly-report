@@ -1,18 +1,18 @@
 {
- "generated_at_utc": "2026-12-07 06:05:34",
- "vm_status_at_utc": "2026-12-07 06:00:02",
+ "generated_at_utc": "2026-12-14 06:05:24",
+ "vm_status_at_utc": "2026-12-14 06:00:01",
  "host": "dggcollectorsbig",
  "disk": {
   "total_gb": 309.95,
-  "used_gb": 212.01,
-  "free_gb": 97.93,
-  "used_share": 0.684,
+  "used_gb": 214.82,
+  "free_gb": 95.12,
+  "used_share": 0.6931,
   "breakdown_gb": {
-   "finished_data": 99.45,
-   "collector_logs": 61.81,
+   "finished_data": 101.06,
+   "collector_logs": 62.97,
    "crawler": 1.5,
    "docker": null,
-   "other": 49.25
+   "other": 49.29
   },
   "flags": [
    "backup-reminder",
@@ -49,50 +49,50 @@
    "flags": [],
    "runs": [
     {
-     "start": "2026-12-03 00:00:04",
-     "end": "2026-12-03 02:02:27",
+     "start": "2026-12-10 00:00:06",
+     "end": "2026-12-10 01:54:31",
+     "interrupted": false,
+     "hours": 1.9,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-11 00:00:04",
+     "end": "2026-12-11 02:01:16",
      "interrupted": false,
      "hours": 2.0,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-04 00:00:03",
-     "end": "2026-12-04 02:07:08",
+     "start": "2026-12-12 00:00:04",
+     "end": "2026-12-12 02:09:27",
      "interrupted": false,
-     "hours": 2.1,
+     "hours": 2.2,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-05 00:00:03",
-     "end": "2026-12-05 02:32:39",
+     "start": "2026-12-13 00:00:03",
+     "end": "2026-12-13 02:20:06",
      "interrupted": false,
-     "hours": 2.5,
+     "hours": 2.3,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-06 00:00:03",
-     "end": "2026-12-06 01:54:45",
+     "start": "2026-12-14 00:00:04",
+     "end": "2026-12-14 02:02:47",
      "interrupted": false,
-     "hours": 1.9,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-07 00:00:03",
-     "end": "2026-12-07 01:55:42",
-     "interrupted": false,
-     "hours": 1.9,
+     "hours": 2.0,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     }
    ],
-   "median_run_hours": 2.05,
+   "median_run_hours": 2.1,
    "last_finished": {
-    "start": "2026-12-07 00:00:03",
-    "end": "2026-12-07 01:55:42",
+    "start": "2026-12-14 00:00:04",
+    "end": "2026-12-14 02:02:47",
     "coverage": 1.0,
     "specs_done": 3,
     "specs_total": 3
@@ -102,15 +102,15 @@
    "stuck_specs": [],
    "errors_in_log": 0,
    "logs_gb": 0.22,
-   "finished_gb": 0.5,
+   "finished_gb": 0.51,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
      "files": 24,
      "rows": 119560,
      "imputed_1000": 0,
-     "api_1000": 29394,
+     "api_1000": 29437,
      "zero": 0,
      "placeholder": 0,
      "nan": 0
@@ -133,50 +133,50 @@
    "flags": [],
    "runs": [
     {
-     "start": "2026-12-03 00:00:05",
-     "end": "2026-12-03 02:05:36",
+     "start": "2026-12-10 00:00:06",
+     "end": "2026-12-10 01:58:22",
+     "interrupted": false,
+     "hours": 2.0,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-11 00:00:05",
+     "end": "2026-12-11 02:05:26",
      "interrupted": false,
      "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-04 00:00:04",
-     "end": "2026-12-04 02:11:16",
+     "start": "2026-12-12 00:00:03",
+     "end": "2026-12-12 02:08:24",
      "interrupted": false,
-     "hours": 2.2,
+     "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-05 00:00:04",
-     "end": "2026-12-05 02:42:47",
+     "start": "2026-12-13 00:00:04",
+     "end": "2026-12-13 02:23:42",
      "interrupted": false,
-     "hours": 2.7,
+     "hours": 2.4,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-06 00:00:04",
-     "end": "2026-12-06 01:58:17",
+     "start": "2026-12-14 00:00:04",
+     "end": "2026-12-14 02:06:54",
      "interrupted": false,
-     "hours": 2.0,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-07 00:00:04",
-     "end": "2026-12-07 02:01:00",
-     "interrupted": false,
-     "hours": 2.0,
+     "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     }
    ],
-   "median_run_hours": 2.1500000000000004,
+   "median_run_hours": 2.1,
    "last_finished": {
-    "start": "2026-12-07 00:00:04",
-    "end": "2026-12-07 02:01:00",
+    "start": "2026-12-14 00:00:04",
+    "end": "2026-12-14 02:06:54",
     "coverage": 1.0,
     "specs_done": 3,
     "specs_total": 3
@@ -189,12 +189,12 @@
    "finished_gb": 0.48,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
      "files": 24,
      "rows": 123480,
      "imputed_1000": 0,
-     "api_1000": 34324,
+     "api_1000": 34395,
      "zero": 0,
      "placeholder": 0,
      "nan": 0
@@ -219,86 +219,86 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:05",
-     "end": "2026-12-03 12:25:18",
+     "start": "2026-12-10 00:00:02",
+     "end": "2026-12-10 11:11:41",
      "interrupted": false,
-     "hours": 12.4,
+     "hours": 11.2,
      "coverage": 1.0,
-     "missing_mau_share": 0.086
+     "missing_mau_share": 0.0841
     },
     {
-     "start": "2026-12-04 00:00:04",
-     "end": "2026-12-04 12:00:32",
+     "start": "2026-12-11 00:00:02",
+     "end": "2026-12-11 12:39:44",
      "interrupted": false,
-     "hours": 12.0,
+     "hours": 12.7,
      "coverage": 1.0,
-     "missing_mau_share": 0.0846
+     "missing_mau_share": 0.0848
     },
     {
-     "start": "2026-12-05 00:00:05",
-     "end": "2026-12-05 12:14:37",
+     "start": "2026-12-12 00:00:03",
+     "end": "2026-12-12 11:50:54",
      "interrupted": false,
-     "hours": 12.2,
+     "hours": 11.8,
      "coverage": 1.0,
-     "missing_mau_share": 0.0887
+     "missing_mau_share": 0.0859
     },
     {
-     "start": "2026-12-06 00:00:05",
-     "end": "2026-12-06 11:28:16",
+     "start": "2026-12-13 00:00:05",
+     "end": "2026-12-13 11:50:12",
      "interrupted": false,
-     "hours": 11.5,
+     "hours": 11.8,
      "coverage": 1.0,
-     "missing_mau_share": 0.0846
+     "missing_mau_share": 0.084
     },
     {
-     "start": "2026-12-07 00:00:04",
+     "start": "2026-12-14 00:00:03",
      "end": null,
      "interrupted": false,
      "hours": 6.0,
-     "coverage": 0.5489,
-     "missing_mau_share": 0.0769
+     "coverage": 0.3832,
+     "missing_mau_share": 0.0829
     }
    ],
-   "median_run_hours": 12.1,
+   "median_run_hours": 11.8,
    "last_finished": {
-    "start": "2026-12-06 00:00:05",
-    "end": "2026-12-06 11:28:16",
+    "start": "2026-12-13 00:00:05",
+    "end": "2026-12-13 11:50:12",
     "coverage": 1.0,
     "specs_done": 107,
     "specs_total": 107
    },
    "current": {
-    "start": "2026-12-07 00:00:04",
+    "start": "2026-12-14 00:00:03",
     "hours_so_far": 6.0,
-    "coverage_so_far": 0.5489,
-    "spec": "MKD_gadm1",
+    "coverage_so_far": 0.3832,
+    "spec": "IRQ_gadm1",
     "idle_hours": -0.0
    },
    "missing_specs_last_finished": {},
    "stuck_specs": [],
    "errors_in_log": 3,
    "logs_gb": 1.62,
-   "finished_gb": 3.1,
+   "finished_gb": 3.13,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 812,
-     "rows": 747840,
-     "imputed_1000": 125097,
-     "api_1000": 67916,
+     "files": 795,
+     "rows": 731424,
+     "imputed_1000": 123990,
+     "api_1000": 66765,
      "zero": 0,
-     "placeholder": 4656,
+     "placeholder": 456,
      "nan": 0
     },
     "better": {
-     "files": 653,
-     "rows": 610926,
+     "files": 635,
+     "rows": 596391,
      "imputed_1000": 0,
-     "api_1000": 19,
-     "zero": 30603,
+     "api_1000": 17,
+     "zero": 33025,
      "placeholder": 456,
-     "nan": 63894
+     "nan": 62447
     }
    },
    "db": null
@@ -311,86 +311,86 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:06",
-     "end": "2026-12-03 13:06:13",
+     "start": "2026-12-10 00:00:01",
+     "end": "2026-12-10 11:50:46",
      "interrupted": false,
-     "hours": 13.1,
+     "hours": 11.8,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0653
+    },
+    {
+     "start": "2026-12-11 00:00:07",
+     "end": "2026-12-11 12:08:55",
+     "interrupted": false,
+     "hours": 12.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0654
     },
     {
-     "start": "2026-12-04 00:00:05",
-     "end": "2026-12-04 12:47:50",
+     "start": "2026-12-12 00:00:02",
+     "end": "2026-12-12 12:25:57",
      "interrupted": false,
-     "hours": 12.8,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0658
-    },
-    {
-     "start": "2026-12-05 00:00:05",
-     "end": "2026-12-05 12:41:03",
-     "interrupted": false,
-     "hours": 12.7,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0655
-    },
-    {
-     "start": "2026-12-06 00:00:06",
-     "end": "2026-12-06 11:59:48",
-     "interrupted": false,
-     "hours": 12.0,
+     "hours": 12.4,
      "coverage": 1.0,
      "missing_mau_share": 0.0652
     },
     {
-     "start": "2026-12-07 00:00:02",
+     "start": "2026-12-13 00:00:05",
+     "end": "2026-12-13 12:34:47",
+     "interrupted": false,
+     "hours": 12.6,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0653
+    },
+    {
+     "start": "2026-12-14 00:00:06",
      "end": null,
      "interrupted": false,
      "hours": 6.0,
-     "coverage": 0.5058,
-     "missing_mau_share": 0.0622
+     "coverage": 0.3769,
+     "missing_mau_share": 0.0628
     }
    ],
-   "median_run_hours": 12.75,
+   "median_run_hours": 12.25,
    "last_finished": {
-    "start": "2026-12-06 00:00:06",
-    "end": "2026-12-06 11:59:48",
+    "start": "2026-12-13 00:00:05",
+    "end": "2026-12-13 12:34:47",
     "coverage": 1.0,
     "specs_done": 107,
     "specs_total": 107
    },
    "current": {
-    "start": "2026-12-07 00:00:02",
+    "start": "2026-12-14 00:00:06",
     "hours_so_far": 6.0,
-    "coverage_so_far": 0.5058,
-    "spec": "MEX_gadm1",
-    "idle_hours": -0.0
+    "coverage_so_far": 0.3769,
+    "spec": "IND_gadm1",
+    "idle_hours": 0.0
    },
    "missing_specs_last_finished": {},
    "stuck_specs": [],
    "errors_in_log": 2,
-   "logs_gb": 1.01,
-   "finished_gb": 1.29,
+   "logs_gb": 1.0,
+   "finished_gb": 1.33,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 811,
-     "rows": 743565,
-     "imputed_1000": 158653,
-     "api_1000": 87579,
+     "files": 794,
+     "rows": 730797,
+     "imputed_1000": 156146,
+     "api_1000": 86245,
      "zero": 0,
-     "placeholder": 2248,
+     "placeholder": 2416,
      "nan": 0
     },
     "better": {
-     "files": 747,
-     "rows": 691866,
+     "files": 729,
+     "rows": 679839,
      "imputed_1000": 0,
-     "api_1000": 1,
-     "zero": 58303,
+     "api_1000": 2,
+     "zero": 60387,
      "placeholder": 0,
-     "nan": 48733
+     "nan": 47698
     }
    },
    "db": null
@@ -403,50 +403,50 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:07",
-     "end": "2026-12-03 02:04:02",
+     "start": "2026-12-10 00:00:05",
+     "end": "2026-12-10 01:52:15",
+     "interrupted": false,
+     "hours": 1.9,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-11 00:00:06",
+     "end": "2026-12-11 02:05:17",
      "interrupted": false,
      "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-04 00:00:06",
-     "end": "2026-12-04 02:10:16",
+     "start": "2026-12-12 00:00:06",
+     "end": "2026-12-12 02:08:40",
      "interrupted": false,
-     "hours": 2.2,
+     "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-05 00:00:06",
-     "end": "2026-12-05 02:40:35",
+     "start": "2026-12-13 00:00:03",
+     "end": "2026-12-13 02:19:59",
      "interrupted": false,
-     "hours": 2.7,
+     "hours": 2.3,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     },
     {
-     "start": "2026-12-06 00:00:06",
-     "end": "2026-12-06 01:55:03",
+     "start": "2026-12-14 00:00:05",
+     "end": "2026-12-14 02:03:38",
      "interrupted": false,
-     "hours": 1.9,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-07 00:00:05",
-     "end": "2026-12-07 01:56:14",
-     "interrupted": false,
-     "hours": 1.9,
+     "hours": 2.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0
     }
    ],
-   "median_run_hours": 2.1500000000000004,
+   "median_run_hours": 2.1,
    "last_finished": {
-    "start": "2026-12-07 00:00:05",
-    "end": "2026-12-07 01:56:14",
+    "start": "2026-12-14 00:00:05",
+    "end": "2026-12-14 02:03:38",
     "coverage": 1.0,
     "specs_done": 107,
     "specs_total": 107
@@ -456,27 +456,27 @@
    "stuck_specs": [],
    "errors_in_log": 0,
    "logs_gb": 0.5,
-   "finished_gb": 1.16,
+   "finished_gb": 1.17,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
      "files": 856,
      "rows": 125136,
-     "imputed_1000": 10548,
-     "api_1000": 8814,
+     "imputed_1000": 10564,
+     "api_1000": 8795,
      "zero": 0,
      "placeholder": 72,
      "nan": 0
     },
     "better": {
-     "files": 488,
-     "rows": 62865,
+     "files": 489,
+     "rows": 63486,
      "imputed_1000": 0,
-     "api_1000": 5,
-     "zero": 4650,
+     "api_1000": 2,
+     "zero": 4987,
      "placeholder": 0,
-     "nan": 1
+     "nan": 4
     }
    },
    "db": null
@@ -489,50 +489,50 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:07",
-     "end": "2026-12-03 02:10:25",
+     "start": "2026-12-10 00:00:04",
+     "end": "2026-12-10 01:57:38",
+     "interrupted": false,
+     "hours": 2.0,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-11 00:00:03",
+     "end": "2026-12-11 02:05:32",
+     "interrupted": false,
+     "hours": 2.1,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-12 00:00:05",
+     "end": "2026-12-12 02:08:27",
+     "interrupted": false,
+     "hours": 2.1,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-13 00:00:07",
+     "end": "2026-12-13 02:26:29",
+     "interrupted": false,
+     "hours": 2.4,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0
+    },
+    {
+     "start": "2026-12-14 00:00:07",
+     "end": "2026-12-14 02:09:41",
      "interrupted": false,
      "hours": 2.2,
      "coverage": 1.0,
      "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-04 00:00:07",
-     "end": "2026-12-04 02:15:33",
-     "interrupted": false,
-     "hours": 2.3,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-05 00:00:07",
-     "end": "2026-12-05 02:47:50",
-     "interrupted": false,
-     "hours": 2.8,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0002
-    },
-    {
-     "start": "2026-12-06 00:00:07",
-     "end": "2026-12-06 02:00:17",
-     "interrupted": false,
-     "hours": 2.0,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
-    },
-    {
-     "start": "2026-12-07 00:00:05",
-     "end": "2026-12-07 01:59:35",
-     "interrupted": false,
-     "hours": 2.0,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0
     }
    ],
-   "median_run_hours": 2.25,
+   "median_run_hours": 2.1,
    "last_finished": {
-    "start": "2026-12-07 00:00:05",
-    "end": "2026-12-07 01:59:35",
+    "start": "2026-12-14 00:00:07",
+    "end": "2026-12-14 02:09:41",
     "coverage": 1.0,
     "specs_done": 107,
     "specs_total": 107
@@ -542,64 +542,39 @@
    "stuck_specs": [],
    "errors_in_log": 0,
    "logs_gb": 0.22,
-   "finished_gb": 0.38,
+   "finished_gb": 0.39,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
      "files": 856,
      "rows": 125136,
-     "imputed_1000": 16634,
-     "api_1000": 14068,
+     "imputed_1000": 16572,
+     "api_1000": 14050,
      "zero": 0,
      "placeholder": 72,
      "nan": 0
     },
     "better": {
-     "files": 612,
-     "rows": 86553,
+     "files": 615,
+     "rows": 88074,
      "imputed_1000": 0,
-     "api_1000": 1,
-     "zero": 7470,
+     "api_1000": 0,
+     "zero": 7434,
      "placeholder": 0,
-     "nan": 34
+     "nan": 6
     }
    },
    "db": null
   },
   {
    "collection": "dgg_subnational_tessellated_age",
-   "column": "stuck",
+   "column": "healthy",
    "flags": [
-    "stuck-spec",
     "log-intervention",
     "placeholder-rows"
    ],
    "runs": [
-    {
-     "start": "2026-11-28 00:00:06",
-     "end": "2026-11-29 23:36:00",
-     "interrupted": false,
-     "hours": 47.6,
-     "coverage": 0.9881,
-     "missing_mau_share": 0.0955
-    },
-    {
-     "start": "2026-11-30 00:00:05",
-     "end": "2026-12-01 23:30:41",
-     "interrupted": true,
-     "hours": 47.5,
-     "coverage": 0.966,
-     "missing_mau_share": 0.0964
-    },
-    {
-     "start": "2026-12-01 23:30:41",
-     "end": "2026-12-03 23:40:49",
-     "interrupted": false,
-     "hours": 48.2,
-     "coverage": 0.9881,
-     "missing_mau_share": 0.0984
-    },
     {
      "start": "2026-12-04 00:00:07",
      "end": "2026-12-06 01:08:43",
@@ -610,167 +585,170 @@
     },
     {
      "start": "2026-12-07 00:00:06",
+     "end": "2026-12-08 19:17:37",
+     "interrupted": false,
+     "hours": 43.3,
+     "coverage": 0.9881,
+     "missing_mau_share": 0.0977
+    },
+    {
+     "start": "2026-12-09 00:00:05",
+     "end": "2026-12-10 18:01:40",
+     "interrupted": false,
+     "hours": 42.0,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0963
+    },
+    {
+     "start": "2026-12-11 00:00:02",
+     "end": "2026-12-12 17:37:23",
+     "interrupted": false,
+     "hours": 41.6,
+     "coverage": 1.0,
+     "missing_mau_share": 0.1014
+    },
+    {
+     "start": "2026-12-13 00:00:06",
      "end": null,
      "interrupted": false,
-     "hours": 6.0,
-     "coverage": 0.1576,
-     "missing_mau_share": 0.0817
+     "hours": 30.0,
+     "coverage": 0.74,
+     "missing_mau_share": 0.0968
     }
    ],
-   "median_run_hours": 48.2,
+   "median_run_hours": 42.65,
    "last_finished": {
-    "start": "2026-12-04 00:00:07",
-    "end": "2026-12-06 01:08:43",
-    "coverage": 0.9881,
-    "specs_done": 126,
+    "start": "2026-12-11 00:00:02",
+    "end": "2026-12-12 17:37:23",
+    "coverage": 1.0,
+    "specs_done": 127,
     "specs_total": 127
    },
    "current": {
-    "start": "2026-12-07 00:00:06",
-    "hours_so_far": 6.0,
-    "coverage_so_far": 0.1576,
-    "spec": "COD_gadm1",
+    "start": "2026-12-13 00:00:06",
+    "hours_so_far": 30.0,
+    "coverage_so_far": 0.74,
+    "spec": "RWA_gadm1",
     "idle_hours": -0.0
    },
-   "missing_specs_last_finished": {
-    "UKR_gadm1": "20261124"
-   },
-   "stuck_specs": [
-    {
-     "file": "dataframe_collecting_UKR_gadm1_20261124.csv.gz",
-     "spec": "UKR_gadm1",
-     "stamp": "20261124",
-     "age_days": 12.3,
-     "finished_exists": true
-    }
-   ],
+   "missing_specs_last_finished": {},
+   "stuck_specs": [],
    "errors_in_log": 0,
-   "logs_gb": 29.19,
-   "finished_gb": 50.46,
+   "logs_gb": 30.02,
+   "finished_gb": 51.04,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 396,
-     "rows": 399570,
-     "imputed_1000": 56966,
-     "api_1000": 38210,
-     "zero": 29,
-     "placeholder": 3216,
+     "files": 476,
+     "rows": 481308,
+     "imputed_1000": 68724,
+     "api_1000": 45719,
+     "zero": 32,
+     "placeholder": 2280,
      "nan": 0
     },
     "better": {
-     "files": 341,
-     "rows": 352146,
+     "files": 418,
+     "rows": 435708,
      "imputed_1000": 0,
-     "api_1000": 7,
-     "zero": 6189,
+     "api_1000": 9,
+     "zero": 8162,
      "placeholder": 2280,
-     "nan": 38601
+     "nan": 47229
     }
    },
    "db": null
   },
   {
    "collection": "dgg_subnational_tessellated_age_ins",
-   "column": "stuck",
+   "column": "healthy",
    "flags": [
-    "stuck-spec",
     "log-intervention",
     "placeholder-rows"
    ],
    "runs": [
     {
-     "start": "2026-11-29 00:00:08",
-     "end": "2026-11-30 20:42:59",
-     "interrupted": false,
-     "hours": 44.7,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0736
-    },
-    {
-     "start": "2026-12-01 00:00:07",
-     "end": "2026-12-01 23:30:41",
-     "interrupted": true,
-     "hours": 23.5,
-     "coverage": 0.492,
-     "missing_mau_share": 0.0739
-    },
-    {
-     "start": "2026-12-01 23:30:41",
-     "end": "2026-12-03 21:42:21",
-     "interrupted": false,
-     "hours": 46.2,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0737
-    },
-    {
-     "start": "2026-12-04 00:00:08",
-     "end": "2026-12-05 20:07:49",
-     "interrupted": false,
-     "hours": 44.1,
-     "coverage": 0.9973,
-     "missing_mau_share": 0.0743
-    },
-    {
      "start": "2026-12-06 00:00:08",
+     "end": "2026-12-07 16:46:46",
+     "interrupted": false,
+     "hours": 40.8,
+     "coverage": 0.9973,
+     "missing_mau_share": 0.0735
+    },
+    {
+     "start": "2026-12-08 00:00:07",
+     "end": "2026-12-09 19:58:28",
+     "interrupted": false,
+     "hours": 44.0,
+     "coverage": 0.9973,
+     "missing_mau_share": 0.0746
+    },
+    {
+     "start": "2026-12-10 00:00:03",
+     "end": "2026-12-10 23:00:38",
+     "interrupted": true,
+     "hours": 23.0,
+     "coverage": 0.5859,
+     "missing_mau_share": 0.0794
+    },
+    {
+     "start": "2026-12-10 23:00:38",
+     "end": "2026-12-12 16:28:15",
+     "interrupted": false,
+     "hours": 41.5,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0738
+    },
+    {
+     "start": "2026-12-13 00:00:02",
      "end": null,
      "interrupted": false,
      "hours": 30.0,
-     "coverage": 0.7604,
-     "missing_mau_share": 0.0719
+     "coverage": 0.7121,
+     "missing_mau_share": 0.071
     }
    ],
-   "median_run_hours": 44.7,
+   "median_run_hours": 41.5,
    "last_finished": {
-    "start": "2026-12-04 00:00:08",
-    "end": "2026-12-05 20:07:49",
-    "coverage": 0.9973,
-    "specs_done": 125,
+    "start": "2026-12-10 23:00:38",
+    "end": "2026-12-12 16:28:15",
+    "coverage": 1.0,
+    "specs_done": 126,
     "specs_total": 126
    },
    "current": {
-    "start": "2026-12-06 00:00:08",
+    "start": "2026-12-13 00:00:02",
     "hours_so_far": 30.0,
-    "coverage_so_far": 0.7604,
-    "spec": "PER_gadm1",
+    "coverage_so_far": 0.7121,
+    "spec": null,
     "idle_hours": -0.0
    },
-   "missing_specs_last_finished": {
-    "VCT_gadm1": "20261201"
-   },
-   "stuck_specs": [
-    {
-     "file": "dataframe_collecting_VCT_gadm1_20261201.csv.gz",
-     "spec": "VCT_gadm1",
-     "stamp": "20261201",
-     "age_days": 5.3,
-     "finished_exists": true
-    }
-   ],
+   "missing_specs_last_finished": {},
+   "stuck_specs": [],
    "errors_in_log": 0,
-   "logs_gb": 13.22,
-   "finished_gb": 17.74,
+   "logs_gb": 13.49,
+   "finished_gb": 18.35,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 463,
-     "rows": 474867,
-     "imputed_1000": 103398,
-     "api_1000": 54626,
-     "zero": 36,
-     "placeholder": 4072,
+     "files": 472,
+     "rows": 474639,
+     "imputed_1000": 101886,
+     "api_1000": 52768,
+     "zero": 35,
+     "placeholder": 3972,
      "nan": 0
     },
     "better": {
-     "files": 461,
-     "rows": 473043,
+     "files": 471,
+     "rows": 471960,
      "imputed_1000": 0,
-     "api_1000": 0,
-     "zero": 31958,
+     "api_1000": 2,
+     "zero": 33405,
      "placeholder": 2280,
-     "nan": 34943
+     "nan": 35330
     }
    },
    "db": null
@@ -784,80 +762,86 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:08",
-     "end": "2026-12-03 05:24:29",
+     "start": "2026-12-10 00:00:03",
+     "end": "2026-12-10 05:02:32",
      "interrupted": false,
-     "hours": 5.4,
+     "hours": 5.0,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0027
+    },
+    {
+     "start": "2026-12-11 00:00:03",
+     "end": "2026-12-11 04:59:06",
+     "interrupted": false,
+     "hours": 5.0,
      "coverage": 1.0,
      "missing_mau_share": 0.0026
     },
     {
-     "start": "2026-12-04 00:00:09",
-     "end": "2026-12-04 05:39:28",
+     "start": "2026-12-12 00:00:07",
+     "end": "2026-12-12 05:06:18",
      "interrupted": false,
-     "hours": 5.7,
+     "hours": 5.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0026
     },
     {
-     "start": "2026-12-05 00:00:07",
-     "end": "2026-12-05 05:42:59",
+     "start": "2026-12-13 00:00:02",
+     "end": "2026-12-13 05:18:17",
      "interrupted": false,
-     "hours": 5.7,
+     "hours": 5.3,
      "coverage": 1.0,
-     "missing_mau_share": 0.0026
+     "missing_mau_share": 0.0027
     },
     {
-     "start": "2026-12-06 00:00:09",
-     "end": "2026-12-06 04:56:28",
+     "start": "2026-12-14 00:00:08",
+     "end": null,
      "interrupted": false,
-     "hours": 4.9,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0026
-    },
-    {
-     "start": "2026-12-07 00:00:07",
-     "end": "2026-12-07 05:11:04",
-     "interrupted": false,
-     "hours": 5.2,
-     "coverage": 1.0,
-     "missing_mau_share": 0.003
+     "hours": 6.0,
+     "coverage": 0.834,
+     "missing_mau_share": 0.0021
     }
    ],
-   "median_run_hours": 5.550000000000001,
+   "median_run_hours": 5.05,
    "last_finished": {
-    "start": "2026-12-07 00:00:07",
-    "end": "2026-12-07 05:11:04",
+    "start": "2026-12-13 00:00:02",
+    "end": "2026-12-13 05:18:17",
     "coverage": 1.0,
     "specs_done": 127,
     "specs_total": 127
    },
-   "current": null,
+   "current": {
+    "start": "2026-12-14 00:00:08",
+    "hours_so_far": 6.0,
+    "coverage_so_far": 0.834,
+    "spec": "TUN_gadm1",
+    "idle_hours": -0.0
+   },
    "missing_specs_last_finished": {},
    "stuck_specs": [],
-   "errors_in_log": 1,
-   "logs_gb": 10.66,
-   "finished_gb": 17.3,
+   "errors_in_log": 0,
+   "logs_gb": 10.7,
+   "finished_gb": 17.45,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 1016,
-     "rows": 163080,
-     "imputed_1000": 10302,
-     "api_1000": 10226,
-     "zero": 217,
+     "files": 1001,
+     "rows": 159696,
+     "imputed_1000": 10006,
+     "api_1000": 10075,
+     "zero": 207,
      "placeholder": 720,
      "nan": 0
     },
     "better": {
-     "files": 661,
-     "rows": 99972,
+     "files": 656,
+     "rows": 99099,
      "imputed_1000": 0,
      "api_1000": 4,
-     "zero": 2639,
+     "zero": 2741,
      "placeholder": 0,
-     "nan": 448
+     "nan": 425
     }
    },
    "db": null
@@ -870,80 +854,86 @@
    ],
    "runs": [
     {
-     "start": "2026-12-03 00:00:03",
-     "end": "2026-12-03 05:26:05",
+     "start": "2026-12-10 00:00:01",
+     "end": "2026-12-10 05:04:04",
      "interrupted": false,
-     "hours": 5.4,
+     "hours": 5.1,
      "coverage": 1.0,
      "missing_mau_share": 0.0027
     },
     {
-     "start": "2026-12-04 00:00:02",
-     "end": "2026-12-04 05:40:00",
-     "interrupted": false,
-     "hours": 5.7,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0027
-    },
-    {
-     "start": "2026-12-05 00:00:03",
-     "end": "2026-12-05 05:56:24",
-     "interrupted": false,
-     "hours": 5.9,
-     "coverage": 1.0,
-     "missing_mau_share": 0.0031
-    },
-    {
-     "start": "2026-12-06 00:00:03",
-     "end": "2026-12-06 04:57:42",
+     "start": "2026-12-11 00:00:01",
+     "end": "2026-12-11 05:00:27",
      "interrupted": false,
      "hours": 5.0,
      "coverage": 1.0,
      "missing_mau_share": 0.0027
     },
     {
-     "start": "2026-12-07 00:00:08",
-     "end": "2026-12-07 05:12:45",
+     "start": "2026-12-12 00:00:02",
+     "end": "2026-12-12 05:07:50",
      "interrupted": false,
-     "hours": 5.2,
+     "hours": 5.1,
      "coverage": 1.0,
-     "missing_mau_share": 0.003
+     "missing_mau_share": 0.0027
+    },
+    {
+     "start": "2026-12-13 00:00:01",
+     "end": "2026-12-13 05:20:27",
+     "interrupted": false,
+     "hours": 5.3,
+     "coverage": 1.0,
+     "missing_mau_share": 0.0027
+    },
+    {
+     "start": "2026-12-14 00:00:02",
+     "end": null,
+     "interrupted": false,
+     "hours": 6.0,
+     "coverage": 0.8105,
+     "missing_mau_share": 0.0022
     }
    ],
-   "median_run_hours": 5.550000000000001,
+   "median_run_hours": 5.1,
    "last_finished": {
-    "start": "2026-12-07 00:00:08",
-    "end": "2026-12-07 05:12:45",
+    "start": "2026-12-13 00:00:01",
+    "end": "2026-12-13 05:20:27",
     "coverage": 1.0,
     "specs_done": 126,
     "specs_total": 126
    },
-   "current": null,
+   "current": {
+    "start": "2026-12-14 00:00:02",
+    "hours_so_far": 6.0,
+    "coverage_so_far": 0.8105,
+    "spec": "THA_gadm1",
+    "idle_hours": -0.0
+   },
    "missing_specs_last_finished": {},
    "stuck_specs": [],
    "errors_in_log": 1,
-   "logs_gb": 4.95,
-   "finished_gb": 7.04,
+   "logs_gb": 4.98,
+   "finished_gb": 7.21,
    "sparse_7d": {
     "window_days": 7,
-    "since": "2026-11-30",
+    "since": "2026-12-07",
     "raw": {
-     "files": 1008,
-     "rows": 162576,
-     "imputed_1000": 19232,
-     "api_1000": 17993,
-     "zero": 216,
+     "files": 988,
+     "rows": 158724,
+     "imputed_1000": 18786,
+     "api_1000": 17658,
+     "zero": 207,
      "placeholder": 720,
      "nan": 0
     },
     "better": {
-     "files": 821,
-     "rows": 129780,
+     "files": 807,
+     "rows": 127611,
      "imputed_1000": 0,
-     "api_1000": 2,
-     "zero": 6124,
+     "api_1000": 1,
+     "zero": 5592,
      "placeholder": 720,
-     "nan": 460
+     "nan": 424
     }
    },
    "db": null
